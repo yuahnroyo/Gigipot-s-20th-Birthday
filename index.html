@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday First Page</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #e9e7e7;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    .page {
+      width: 850px;
+      height: 1200px;
+      background: #e9e7e7;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .text-wrap {
+      position: absolute;
+      top: 105px;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      z-index: 3;
+    }
+
+    .happy {
+      font-size: 110px;
+      line-height: 0.9;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #111;
+    }
+
+    .birthday {
+      font-size: 102px;
+      line-height: 0.9;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #111;
+      margin-top: 5px;
+    }
+
+    .to-you {
+      font-family: 'Great Vibes', cursive;
+      font-size: 88px;
+      color: #c2554a;
+      line-height: 1;
+      margin-top: 6px;
+    }
+
+    .flowers {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 820px;
+      z-index: 1;
+    }
+
+    .gift-link {
+      position: absolute;
+      right: 45px;
+      bottom: 78px;
+      width: 85px;
+      height: 85px;
+      display: block;
+      text-decoration: none;
+      z-index: 5;
+      transition: transform 0.2s ease;
+    }
+
+    .gift-link:hover {
+      transform: scale(1.08);
+    }
+
+    .gift-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <div class="text-wrap">
+      <div class="happy">HAPPY</div>
+      <div class="birthday">BIRTHDAY</div>
+      <div class="to-you">to you</div>
+    </div>
+
+    <svg class="flowers" viewBox="0 0 850 820" xmlns="http://www.w3.org/2000/svg">
+
+      <!-- STEMS -->
+      <g stroke="#000" stroke-width="6" fill="none" stroke-linecap="round">
+        <path d="M175 820 C178 700, 175 500, 163 262" />
+        <path d="M235 820 C240 710, 230 550, 209 347" />
+        <path d="M295 820 C300 700, 308 500, 315 258" />
+        <path d="M350 820 C360 700, 378 500, 385 244" />
+        <path d="M410 820 C420 700, 435 520, 443 265" />
+        <path d="M470 820 C480 700, 510 520, 538 278" />
+        <path d="M560 820 C548 700, 532 580, 518 428" />
+        <path d="M610 820 C615 700, 622 540, 623 323" />
+        <path d="M665 820 C675 710, 695 565, 710 387" />
+      </g>
+
+      <!-- LEAVES -->
+      <g fill="#000">
+        <ellipse cx="165" cy="470" rx="14" ry="28" transform="rotate(-45 165 470)" />
+        <ellipse cx="198" cy="485" rx="14" ry="28" transform="rotate(45 198 485)" />
+        <ellipse cx="172" cy="640" rx="14" ry="28" transform="rotate(-40 172 640)" />
+        <ellipse cx="203" cy="655" rx="14" ry="28" transform="rotate(40 203 655)" />
+
+        <ellipse cx="225" cy="525" rx="14" ry="28" transform="rotate(-35 225 525)" />
+        <ellipse cx="255" cy="555" rx="14" ry="28" transform="rotate(40 255 555)" />
+        <ellipse cx="230" cy="705" rx="14" ry="28" transform="rotate(-35 230 705)" />
+        <ellipse cx="260" cy="720" rx="14" ry="28" transform="rotate(35 260 720)" />
+
+        <ellipse cx="305" cy="355" rx="14" ry="28" transform="rotate(-35 305 355)" />
+        <ellipse cx="335" cy="380" rx="14" ry="28" transform="rotate(45 335 380)" />
+        <ellipse cx="300" cy="610" rx="14" ry="28" transform="rotate(-38 300 610)" />
+        <ellipse cx="335" cy="625" rx="14" ry="28" transform="rotate(38 335 625)" />
+
+        <ellipse cx="370" cy="410" rx="14" ry="28" transform="rotate(-40 370 410)" />
+        <ellipse cx="398" cy="420" rx="14" ry="28" transform="rotate(40 398 420)" />
+        <ellipse cx="360" cy="690" rx="14" ry="28" transform="rotate(-45 360 690)" />
+        <ellipse cx="395" cy="708" rx="14" ry="28" transform="rotate(45 395 708)" />
+
+        <ellipse cx="430" cy="500" rx="14" ry="28" transform="rotate(75 430 500)" />
+        <ellipse cx="455" cy="430" rx="12" ry="24" transform="rotate(-40 455 430)" />
+        <ellipse cx="420" cy="640" rx="14" ry="28" transform="rotate(-45 420 640)" />
+        <ellipse cx="455" cy="660" rx="14" ry="28" transform="rotate(45 455 660)" />
+
+        <ellipse cx="500" cy="485" rx="14" ry="28" transform="rotate(-35 500 485)" />
+        <ellipse cx="530" cy="505" rx="14" ry="28" transform="rotate(40 530 505)" />
+        <ellipse cx="485" cy="690" rx="14" ry="28" transform="rotate(-45 485 690)" />
+        <ellipse cx="520" cy="708" rx="14" ry="28" transform="rotate(45 520 708)" />
+
+        <ellipse cx="535" cy="540" rx="14" ry="28" transform="rotate(-40 535 540)" />
+        <ellipse cx="568" cy="560" rx="14" ry="28" transform="rotate(40 568 560)" />
+        <ellipse cx="545" cy="720" rx="14" ry="28" transform="rotate(-45 545 720)" />
+        <ellipse cx="580" cy="735" rx="14" ry="28" transform="rotate(45 580 735)" />
+
+        <ellipse cx="605" cy="455" rx="14" ry="28" transform="rotate(-35 605 455)" />
+        <ellipse cx="635" cy="475" rx="14" ry="28" transform="rotate(40 635 475)" />
+        <ellipse cx="600" cy="665" rx="14" ry="28" transform="rotate(-45 600 665)" />
+        <ellipse cx="635" cy="685" rx="14" ry="28" transform="rotate(45 635 685)" />
+
+        <ellipse cx="670" cy="575" rx="14" ry="28" transform="rotate(-35 670 575)" />
+        <ellipse cx="705" cy="595" rx="14" ry="28" transform="rotate(50 705 595)" />
+        <ellipse cx="650" cy="730" rx="14" ry="28" transform="rotate(-45 650 730)" />
+        <ellipse cx="685" cy="745" rx="14" ry="28" transform="rotate(45 685 745)" />
+      </g>
+
+      <!-- far left big heart -->
+      <g transform="translate(95,120)">
+        <path d="M0,40 C0,10 18,0 35,0 C52,0 62,12 68,24 C74,12 84,0 101,0 C118,0 136,10 136,40 C136,73 106,108 68,142 C30,108 0,73 0,40Z" fill="#d24f45"/>
+        <g fill="#efb0ac" opacity="0.9">
+          <circle cx="18" cy="28" r="2"/>
+          <circle cx="45" cy="17" r="2"/>
+          <circle cx="90" cy="25" r="2"/>
+          <circle cx="110" cy="48" r="2"/>
+          <circle cx="82" cy="82" r="2"/>
+          <circle cx="58" cy="70" r="2"/>
+          <circle cx="34" cy="95" r="2"/>
+          <circle cx="16" cy="52" r="2"/>
+          <circle cx="63" cy="94" r="2"/>
+          <circle cx="103" cy="86" r="2"/>
+        </g>
+      </g>
+
+      <!-- small pink left -->
+      <g transform="translate(165,265)">
+        <path d="M0,22 C0,6 11,0 22,0 C33,0 40,7 44,14 C48,7 55,0 66,0 C77,0 88,6 88,22 C88,39 69,59 44,82 C19,59 0,39 0,22Z" fill="#cc736e"/>
+        <path d="M14 35 C10 28, 12 18, 20 15" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </g>
+
+      <!-- darker red middle-left -->
+      <g transform="translate(260,155)">
+        <path d="M0,28 C0,8 13,0 27,0 C41,0 49,9 55,18 C61,9 69,0 83,0 C97,0 110,8 110,28 C110,50 86,75 55,103 C24,75 0,50 0,28Z" fill="#b84437"/>
+        <g stroke="#d7746e" stroke-width="2" stroke-linecap="round">
+          <path d="M18 25 L23 13"/>
+          <path d="M42 46 L48 31"/>
+          <path d="M72 25 L79 12"/>
+          <path d="M87 50 L94 36"/>
+        </g>
+      </g>
+
+      <!-- large center heart -->
+      <g transform="translate(318,120)">
+        <path d="M0,34 C0,10 16,0 33,0 C50,0 60,11 67,23 C74,11 84,0 101,0 C118,0 134,10 134,34 C134,60 105,90 67,124 C29,90 0,60 0,34Z" fill="#cf4a41"/>
+      </g>
+
+      <!-- red dotted center-right -->
+      <g transform="translate(395,175)">
+        <path d="M0,23 C0,7 12,0 24,0 C36,0 43,8 48,15 C53,8 60,0 72,0 C84,0 96,7 96,23 C96,42 75,65 48,90 C21,65 0,42 0,23Z" fill="#cf5545"/>
+        <g fill="#b94439" opacity="0.75">
+          <circle cx="24" cy="24" r="2.5"/>
+          <circle cx="58" cy="18" r="2.5"/>
+          <circle cx="73" cy="40" r="2.5"/>
+          <circle cx="43" cy="48" r="2.5"/>
+          <circle cx="30" cy="60" r="2.5"/>
+        </g>
+      </g>
+
+      <!-- dusty pink patterned -->
+      <g transform="translate(490,190)">
+        <path d="M0,22 C0,7 12,0 24,0 C36,0 43,8 48,15 C53,8 60,0 72,0 C84,0 96,7 96,22 C96,41 75,63 48,88 C21,63 0,41 0,22Z" fill="#cb7a73"/>
+        <g stroke="#df6254" stroke-width="3" stroke-linecap="round">
+          <path d="M18 28 q4 -4 8 0"/>
+          <path d="M49 20 q4 5 8 0"/>
+          <path d="M68 45 q4 -4 8 0"/>
+          <path d="M27 54 q4 5 8 0"/>
+          <path d="M71 23 q4 5 8 0"/>
+        </g>
+      </g>
+
+      <!-- red dotted right -->
+      <g transform="translate(575,235)">
+        <path d="M0,22 C0,7 12,0 24,0 C36,0 43,8 48,15 C53,8 60,0 72,0 C84,0 96,7 96,22 C96,41 75,63 48,88 C21,63 0,41 0,22Z" fill="#cb5145"/>
+        <g fill="#b43e35" opacity="0.8">
+          <circle cx="21" cy="19" r="3"/>
+          <circle cx="59" cy="27" r="3"/>
+          <circle cx="35" cy="49" r="3"/>
+        </g>
+      </g>
+
+      <!-- far right pink -->
+      <g transform="translate(655,285)">
+        <path d="M0,26 C0,9 13,0 27,0 C41,0 49,9 55,18 C61,9 69,0 83,0 C97,0 110,9 110,26 C110,48 86,74 55,102 C24,74 0,48 0,26Z" fill="#cf7973"/>
+        <path d="M77 29 C84 20, 95 21, 98 31" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </g>
+
+      <!-- front heart lower middle -->
+      <g transform="translate(470,340)">
+        <path d="M0,22 C0,7 12,0 24,0 C36,0 43,8 48,15 C53,8 60,0 72,0 C84,0 96,7 96,22 C96,41 75,63 48,88 C21,63 0,41 0,22Z" fill="#d75147"/>
+        <g fill="#f0aea9" opacity="0.9">
+          <circle cx="16" cy="21" r="2"/>
+          <circle cx="44" cy="14" r="2"/>
+          <circle cx="67" cy="16" r="2"/>
+          <circle cx="79" cy="29" r="2"/>
+          <circle cx="29" cy="53" r="2"/>
+          <circle cx="60" cy="51" r="2"/>
+          <circle cx="45" cy="72" r="2"/>
+        </g>
+      </g>
+
+    </svg>
+
+    <!-- CLICKABLE BLUE GIFT -->
+    <a href="page2.html" class="gift-link" title="Open gift">
+      <svg class="gift-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="50" cy="88" rx="28" ry="8" fill="#b9c7dc" opacity="0.5"/>
+
+        <rect x="20" y="40" width="60" height="38" rx="4" fill="#9fc3e6"/>
+        <rect x="46" y="40" width="8" height="38" fill="#6e9fd4"/>
+
+        <rect x="16" y="30" width="68" height="14" rx="4" fill="#b7d4f0"/>
+        <rect x="46" y="30" width="8" height="14" fill="#6e9fd4"/>
+
+        <path d="M45 30 C36 16, 18 18, 24 31 C28 39, 39 38, 45 30Z" fill="#6e9fd4"/>
+        <path d="M55 30 C64 16, 82 18, 76 31 C72 39, 61 38, 55 30Z" fill="#6e9fd4"/>
+        <circle cx="50" cy="30" r="5" fill="#5d8dc8"/>
+      </svg>
+    </a>
+
+  </div>
+</body>
+</html>
